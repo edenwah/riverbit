@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import { useState } from "react";
 import ToggleWithText from "./ToggleWithText";
 import PrimaryButton from "./Button/PrimaryButton";
@@ -53,12 +54,14 @@ const AIChatWidget = ({ onClose }: AIChatWidgetProps) => {
       <div className="flex items-center justify-between p-4 border-b border-gray-600">
         <span className="flex items-center gap-1 text-left">🤖 AI Assistant Connected</span>
         <div className="flex gap-2">
-          <img
-            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-            className="w-11 h-11 object-fill cursor-pointer"
+          <button
+            type="button"
             onClick={onClose}
-            alt="Close"
-          />
+            aria-label="Close"
+            className="w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
         </div>
       </div>
 

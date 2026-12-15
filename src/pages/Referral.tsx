@@ -548,7 +548,7 @@ const Referral = () => {
 											</div>
 											<div className="w-full">
 												<Tips
-												iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+												showIcon
 												tips={[
 													"You can set a commission rate of up to 40% for sub-accounts, and the difference will be your earnings.",
 												]}
@@ -745,7 +745,7 @@ const Referral = () => {
 									{/* Upgrade Hints */}
 									<div className="w-full">
 											<Tips
-											iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+											showIcon
 											tips={[
 												"Upgrade unlocks 100K points instantly",
 											]}
@@ -1072,7 +1072,7 @@ const Referral = () => {
 										</div>
 										<div className="w-full">
 										<Tips
-											iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+											showIcon
 											tips={[
 											"You can set up to 35% commission for sub-accounts. The difference will be your earnings.",
 											]}
@@ -1289,7 +1289,7 @@ const Referral = () => {
 												{/* Tips */}
 												<div className="w-full">
 													<Tips
-														iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+														showIcon
 														tips={[
 														"You can set a different commission rate for each invited user, up to 12%.",
 														]}
@@ -1414,7 +1414,7 @@ const Referral = () => {
 										</div>
 										<div className="w-full">
 										<Tips
-											iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+											showIcon
 											tips={[
 											"You can set a commission rate for invited users (≤12%), and the difference will be your net earnings. For example, with a base commission of 15%, if you set 12% for the user, you earn 3% net profit. Sub-accounts can flexibly set commission rates, helping you achieve the best balance of earnings.",
 											]}
@@ -1594,7 +1594,7 @@ const Referral = () => {
 												{/* Tips */}
 												<div className="w-full">
 													<Tips
-														iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+														showIcon
 														tips={[
 														"As a C2C user, you earn 10% commission rebates on trading fees — and your invited users also share in the rewards!",
 														]}

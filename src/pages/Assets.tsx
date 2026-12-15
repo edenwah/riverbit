@@ -1,3 +1,4 @@
+import { ArrowDownToLine, ArrowUpFromLine, ArrowLeftRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import RiverbitLogo from "../components/RiverbitLogo";
 import DesktopNav from "../components/DesktopNav";
@@ -361,7 +362,7 @@ const Assets = () => {
 									<div className="flex flex-col w-full text-left my-4 gap-4">
 										<div className="w-full text-white font-bold my-2 text-left text-2xl">Detailed Analysis</div>
 										<Tips
-											iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+											showIcon
 											tips={[
 												"The following analysis data is for reference only. Historical data is not indicative of future performance; please use caution.",
 											]}
@@ -576,10 +577,7 @@ const Assets = () => {
 								<PrimaryButton
 									size="large"
 									icon={
-									<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/2g3b7i5w_expires_30_days.png"
-										className="w-4 h-6 object-fill"
-									/>
+									<ArrowDownToLine className="w-4 h-4 text-white" aria-hidden="true" />
 									}
 									onClick={() => alert("Deposit Funds pressed")}
 								>
@@ -589,10 +587,7 @@ const Assets = () => {
 								<SecondaryButton
 									size="large"
 									icon={
-									<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/uo736cf0_expires_30_days.png"
-										className="w-4 h-6 object-fill"
-									/>
+									<ArrowUpFromLine className="w-4 h-4 text-white" aria-hidden="true" />
 									}
 									onClick={() => alert("Withdraw Funds pressed")}
 								>
@@ -602,10 +597,7 @@ const Assets = () => {
 								<SecondaryButton
 									size="large"
 									icon={
-									<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/jkf3xms9_expires_30_days.png"
-										className="w-4 h-6 object-fill"
-									/>
+									<ArrowLeftRight className="w-4 h-4 text-white" aria-hidden="true" />
 									}
 									onClick={() => alert("Trade Now pressed")}
 								>

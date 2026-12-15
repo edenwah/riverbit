@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import PrimaryButton from "./Button/PrimaryButton";
 import { SecondaryButton } from "./Button/SecondaryButton";
 import Tips from "./Tips"; // Assuming you have a Tips component
@@ -28,12 +29,14 @@ const AdjustCommissionRateModal = ({
           <span className="flex-1 text-white text-lg font-bold">
             Adjust Commission Rate
           </span>
-          <img
-            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-            className="w-11 h-11 object-fill cursor-pointer"
+          <button
+            type="button"
             onClick={onClose}
-            alt="Close"
-          />
+            aria-label="Close"
+            className="w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
         </div>
 
         <div className="m-6 gap-4">
@@ -71,7 +74,7 @@ const AdjustCommissionRateModal = ({
           {/* Tips */}
           <div className="w-full mt-4">
             <Tips
-              iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+              showIcon
               tips={[
                 "Your Net Commission = 40% – Rate Assigned to Sub-user",
               ]}

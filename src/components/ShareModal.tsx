@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import { useState, type JSX, useRef } from "react";
 import html2canvas from "html2canvas-pro";
 import PrimaryButton from "./Button/PrimaryButton";
@@ -98,12 +99,14 @@ const ShareModal = ({
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-gray-700 ">
           <span className="text-white text-lg font-bold">Share</span>
-          <img
-            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-            className="w-9 h-9 object-fill cursor-pointer"
+          <button
+            type="button"
             onClick={onClose}
-            alt="Close"
-          />
+            aria-label="Close"
+            className="w-9 h-9 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
         </div>
 
         {/* Body */}

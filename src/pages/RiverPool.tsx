@@ -1,3 +1,4 @@
+import { ChevronDown, Copy } from "lucide-react";
 import React, { useState, useRef, useEffect } from "react";
 import RiverbitLogo from "../components/RiverbitLogo";
 import DesktopNav from "../components/DesktopNav";
@@ -150,10 +151,7 @@ const RiverPool = () => {
 												<span className="text-[#8B949E] text-base" >
 													{"0x•••abcd"}
 												</span>
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/8y7btkl5_expires_30_days.png"}
-													className="w-3.5 h-5 object-fill"
-												/>
+												<Copy className="w-4 h-4 text-[#8B949E]" aria-hidden="true" />
 											</div>
 										</div>
 									</div>
@@ -275,10 +273,7 @@ const RiverPool = () => {
 																/>
 																<div className="flex shrink-0 items-center bg-zinc-700 py-[7px] pl-2 pr-[7px] gap-1.5 rounded">
 																	<span className="text-zinc-400 text-sm font-bold">USDC (Arbitrum)</span>
-																	<img
-																		src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/bvauf8h6_expires_30_days.png"
-																		className="w-3 h-[15px] rounded-sm object-fill"
-																	/>
+																	<ChevronDown className="w-4 h-4 text-zinc-400" aria-hidden="true" />
 																</div>
 															</div>
 																													{/* 滑桿與快捷百分比按鈕 */}
@@ -576,10 +571,7 @@ const RiverPool = () => {
 												<span className="text-[#8B949E] text-base" >
 													{"0x•••abcd"}
 												</span>
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/8y7btkl5_expires_30_days.png"}
-													className="w-3.5 h-5 object-fill"
-												/>
+												<Copy className="w-4 h-4 text-[#8B949E]" aria-hidden="true" />
 											</div>
 										</div>
 									</div>
@@ -701,10 +693,7 @@ const RiverPool = () => {
 																/>
 																<div className="flex shrink-0 items-center bg-zinc-700 py-[7px] pl-2 pr-[7px] gap-1.5 rounded">
 																	<span className="text-zinc-400 text-sm font-bold">USDC (Arbitrum)</span>
-																	<img
-																		src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/bvauf8h6_expires_30_days.png"
-																		className="w-3 h-[15px] rounded-sm object-fill"
-																	/>
+																	<ChevronDown className="w-4 h-4 text-zinc-400" aria-hidden="true" />
 																</div>
 															</div>
 																													{/* 滑桿與快捷百分比按鈕 */}

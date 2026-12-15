@@ -1,3 +1,5 @@
+import { FaDiscord, FaXTwitter, FaTelegram, FaGithub } from "react-icons/fa6";
+import { Search, KeyRound, BookOpen, Download, FlaskConical } from "lucide-react";
 import {useEffect, useRef, useState} from "react";
 import RiverbitLogo from "../components/RiverbitLogo";
 import DesktopNav from "../components/DesktopNav";
@@ -128,34 +130,22 @@ const API = () => {
 								</span>
 								<div className="flex flex-col lg:flex-row gap-4 w-full">
 									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg" style={{ backgroundColor: "#92318D" }}>
-										<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/n9sykxhy_expires_30_days.png"
-										className="h-7 rounded-lg object-fill mx-auto"
-										/>
+										<KeyRound className="w-7 h-7 mx-auto text-white" aria-hidden="true" />
 										<span className="text-white text-sm font-bold text-center">Create API Key</span>
 									</div>
 
 									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg border border-[#30363D]" style={{ backgroundColor: "#0D1117" }}>
-										<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/s5g8qhzh_expires_30_days.png"
-										className="h-7 rounded-lg object-fill mx-auto"
-										/>
+										<BookOpen className="w-7 h-7 mx-auto text-white" aria-hidden="true" />
 										<span className="text-white text-sm font-bold text-center">View API Documentation</span>
 									</div>
 
 									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg border border-[#30363D]" style={{ backgroundColor: "#0D1117" }}>
-										<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/ayoovr7s_expires_30_days.png"
-										className="h-7 rounded-lg object-fill mx-auto"
-										/>
+										<Download className="w-7 h-7 mx-auto text-white" aria-hidden="true" />
 										<span className="text-white text-sm font-bold text-center">Download SDK</span>
 									</div>
 
 									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg border border-[#30363D]" style={{ backgroundColor: "#0D1117" }}>
-										<img
-										src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/6m5u7q1n_expires_30_days.png"
-										className="h-7 rounded-lg object-fill mx-auto"
-										/>
+										<FlaskConical className="w-7 h-7 mx-auto text-white" aria-hidden="true" />
 										<span className="text-white text-sm font-bold text-center">Test Tools</span>
 									</div>
 								</div>
@@ -169,10 +159,7 @@ const API = () => {
 												placeholder="Search..."
 												className="flex-1 bg-transparent text-[#ADAEBC] text-base outline-none"
 											/>
-											<img
-												src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/ve4zl4a6_expires_30_days.png"
-												className="w-4 h-6 rounded-md object-fill ml-2"
-											/>
+											<Search className="w-4 h-4 ml-2 shrink-0 text-[#ADAEBC]" aria-hidden="true" />
 										</div>
 
 										<span className="text-white text-lg font-bold " >
@@ -225,10 +212,7 @@ const API = () => {
 										{/* Social Media Inputs */}
 										<div className="flex flex-col items-start gap-3 w-full">
 											<div className="flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg w-full">
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/mmuf8gre_expires_30_days.png"} 
-													className="w-6 h-6 rounded-lg object-fill"
-												/>
+												<FaDiscord className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 												<input
 													placeholder={"Discord"}
 													value={input1}
@@ -237,10 +221,7 @@ const API = () => {
 												/>
 											</div>
 											<div className="flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg w-full">
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/yqwbptrv_expires_30_days.png"} 
-													className="w-6 h-6 rounded-lg object-fill"
-												/>
+												<FaXTwitter className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 												<input
 													placeholder={"X"}
 													value={input2}
@@ -249,10 +230,7 @@ const API = () => {
 												/>
 											</div>
 											<div className="flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg w-full">
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/je4r14de_expires_30_days.png"} 
-													className="w-6 h-6 rounded-lg object-fill"
-												/>
+												<FaTelegram className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 												<input
 													placeholder={"Telegram"}
 													value={input3}
@@ -261,10 +239,7 @@ const API = () => {
 												/>
 											</div>
 											<div className="flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg w-full">
-												<img
-													src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/bj7y10zi_expires_30_days.png"} 
-													className="w-6 h-6 rounded-lg object-fill"
-												/>
+												<FaGithub className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 												<input
 													placeholder={"GitHub"}
 													value={input4}

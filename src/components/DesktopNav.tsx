@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { ChevronDown } from "lucide-react";
 
 interface NavItem {
   label: string;
@@ -52,10 +53,9 @@ const DesktopNav: React.FC = () => {
           type="button"
         >
           <span className="text-zinc-400 text-sm">More</span>
-          <img
-            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/wo9zz3y5_expires_30_days.png"
-            className="w-3 h-[15px] rounded-sm object-fill"
-            alt="More"
+          <ChevronDown
+            className={`w-4 h-4 text-zinc-400 transition-transform ${showMoreDropdown ? "rotate-180" : ""}`}
+            aria-hidden="true"
           />
         </button>
         {showMoreDropdown && (

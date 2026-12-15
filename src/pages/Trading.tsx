@@ -1,3 +1,4 @@
+import { ChevronDown, Pencil, Info, Search } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 import RiverbitLogo from "../components/RiverbitLogo";
 import DesktopNav from "../components/DesktopNav";
@@ -683,11 +684,7 @@ const Trading = () => {
                                                         className="flex items-center gap-1 px-3 py-2 bg-zinc-900 rounded-sm  text-zinc-400 text-sm font-bold focus:outline-none"
                                                         onClick={() => setShowAssetPopup((v) => !v)}
                                                     >
-                                                        <img
-                                                            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/rnvmw36i_expires_30_days.png"
-                                                            className="w-3 h-[15px] rounded-sm object-fill"
-                                                            alt="Select Asset"
-                                                        />
+                                                        <ChevronDown className="w-4 h-4" aria-label="Select Asset" />
                                                     </button>
                                                     {showAssetPopup && (
                                                         <div className="fixed inset-0 z-50 flex items-start md:mt-30 md:ml-4">
@@ -715,10 +712,7 @@ const Trading = () => {
                                                                 {/* Search + Filter */}
                                                                 <div className="flex items-center justify-between w-full px-4 py-4 gap-2 border-b border-[#374151]">
                                                                     <div className="flex items-center flex-1 bg-[#0D1117] py-3 px-2 rounded-sm border border-[#30363D]">
-                                                                        <img
-                                                                            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/alyycaw7_expires_30_days.png"
-                                                                            className="w-4 h-6 mx-4 object-fill"
-                                                                        />
+                                                                        <Search className="w-4 h-4 mx-4 shrink-0 text-[#ADAEBC]" aria-hidden="true" />
                                                                         <input
                                                                             placeholder="Search"
                                                                             value={input10}
@@ -1184,10 +1178,11 @@ const Trading = () => {
                                                             <div className="inline-flex bg-[#30363D] py-1 px-2 rounded text-zinc-400 text-[10px] font-bold cursor-pointer">
                                                             {row.margin.percent}
                                                             </div>
-                                                            <img
-                                                            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/l0hc3xdh_expires_30_days.png"
-                                                            className="w-4 h-4 object-fill cursor-pointer"
-                                                            onClick={() => {
+                                                            <button
+                                                                type="button"
+                                                                aria-label="Adjust Margin"
+                                                                className="text-zinc-400 hover:text-white cursor-pointer"
+                                                                onClick={() => {
                                                                 // currentMargin
                                                                 const currentMargin = parseFloat(
                                                                 row.margin.value.replace(/[$,]/g, "")
@@ -1210,8 +1205,9 @@ const Trading = () => {
                                                                 setShowAdjustMarginModal(true);
 
                                                             }}
-                                                            alt="Adjust Margin"
-                                                            />
+                                                            >
+                                                                <Pencil className="w-4 h-4" />
+                                                            </button>
                                                         </div>
                                                     </td>
 
@@ -1220,10 +1216,11 @@ const Trading = () => {
                                                     <td className="py-2 px-2">
                                                         <div className="flex gap-1 items-center">
                                                             <span>{row.tpSl}</span>
-                                                            <img
-                                                            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/l0hc3xdh_expires_30_days.png"
-                                                            className="w-4 h-4 object-fill cursor-pointer"
-                                                            onClick={() => {
+                                                            <button
+                                                                type="button"
+                                                                aria-label="Edit TP/SL"
+                                                                className="text-zinc-400 hover:text-white cursor-pointer"
+                                                                onClick={() => {
                                                                 setModalData({
                                                                     time: "9/12/2025 17:30:13",
                                                                     coin: row.coin,
@@ -1237,8 +1234,9 @@ const Trading = () => {
                                                                 } as TpslModalData);
                                                                 setShowTPSLModal(true);
                                                             }}
-                                                            alt="TP/SL"
-                                                            />
+                                                            >
+                                                                <Pencil className="w-4 h-4" />
+                                                            </button>
                                                         </div>
                                                     </td>
 
@@ -1371,9 +1369,10 @@ const Trading = () => {
                                             <td className="py-2 px-2">{row.reduceOnly}</td>
                                             <td className="py-2 px-2 flex flex-wrap gap-2 items-center">
                                                 {row.tpSl}
-                                                <img
-                                                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/l0hc3xdh_expires_30_days.png"
-                                                    className="w-4 h-4 object-fill cursor-pointer"
+                                                <button
+                                                    type="button"
+                                                    aria-label="Edit TP/SL"
+                                                    className="text-zinc-400 hover:text-white cursor-pointer"
                                                     onClick={() => {
                                                         setModalData({
                                                             time: "9/12/2025 17:30:13",
@@ -1388,8 +1387,9 @@ const Trading = () => {
                                                         } as TpslModalData);
                                                         setShowTPSLModal(true);
                                                     }}
-                                                    alt="TP/SL"
-                                                    />
+                                                >
+                                                    <Pencil className="w-4 h-4" />
+                                                </button>
                                             </td>
                                             <td className={`py-2 px-2 font-bold gap-2 ${row.action.color}`}>
                                                 <button
@@ -1872,7 +1872,7 @@ const Trading = () => {
                                             {/* AI Insight */} 
                                             <Tips
                                                 title="AI Insight"
-                                                iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+                                                showIcon
                                                 tips={[
                                                     "Bullish trend 78% · Resistance $228.50 ·",
                                                     "Suitable for small position entry",
@@ -2078,7 +2078,7 @@ const Trading = () => {
                                             {/* AI Insight */} 
                                             <Tips
                                                 title="AI Insight"
-                                                iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+                                                showIcon
                                                 tips={[
                                                     "Bullish trend 78% · Resistance $228.50 ·",
                                                     "Suitable for small position entry",
@@ -2350,11 +2350,7 @@ const Trading = () => {
                                                             onClick={() => setShowTifTooltip((v) => !v)}
                                                             tabIndex={0}
                                                             >
-                                                            <img
-                                                                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/32hekqyb_expires_30_days.png"
-                                                                className="w-3 h-3 object-fill"
-                                                                alt="TIF Info"
-                                                            />
+                                                            <Info className="w-3 h-3 text-zinc-400" aria-label="TIF Info" />
                                                             </button>
 
                                                             {showTifTooltip && (
@@ -2384,11 +2380,7 @@ const Trading = () => {
                                                             <option value="ALO">ALO</option>
                                                         </select>
                                                         <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2">
-                                                            <img
-                                                                src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/w4taczak_expires_30_days.png"}
-                                                                className="w-3 h-[15px] rounded-md object-fill"
-                                                                alt="Dropdown"
-                                                            />
+                                                            <ChevronDown className="w-4 h-4 text-zinc-400" aria-hidden="true" />
                                                         </span>
                                                     </div>
                                                 </div>
@@ -2396,7 +2388,7 @@ const Trading = () => {
                                             {/* AI Insight */} 
                                             <Tips
                                                 title="AI Insight"
-                                                iconUrl="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/1uh405kh_expires_30_days.png"
+                                                showIcon
                                                 tips={[
                                                     "Bullish trend 78% · Resistance $228.50 ·",
                                                     "Suitable for small position entry",
