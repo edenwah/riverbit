@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import React, { useState } from "react";
 import PrimaryButton from "./Button/PrimaryButton";
 import Select from "./Select";
@@ -48,12 +49,14 @@ const AdjustOrderModal: React.FC<AdjustOrderModalProps> = ({
           {/* Header */}
           <div className="flex justify-between items-center mb-2">
             <h2 className="text-white text-lg font-bold">Adjust Order</h2>
-            <img
-              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-              alt="close"
-              className="w-8 h-8 cursor-pointer"
+            <button
+              type="button"
               onClick={onClose}
-            />
+              aria-label="Close"
+              className="w-8 h-8 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+            >
+              <X className="w-5 h-5" />
+            </button>
           </div>
 
           {/* Order Info */}

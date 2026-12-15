@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import React from "react";
 import { useState } from "react";
 import ToggleButton from "./ToggleButton";
@@ -65,11 +66,14 @@ const TPSLModal = ({
             {/* Header */}
             <div className="flex items-center self-stretch p-6 mx-[1px]">
               <span className="flex-1 text-white text-lg font-bold">Positions TP/SL</span>
-              <img
-                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-                className="w-11 h-11 object-fill cursor-pointer"
+              <button
+                type="button"
                 onClick={onClose}
-              />
+                aria-label="Close"
+                className="w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
             </div>
 
             {/* Info Rows */}

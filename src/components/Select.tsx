@@ -1,3 +1,4 @@
+import { ChevronDown } from "lucide-react";
 import React from "react";
 
 interface SelectProps {
@@ -36,10 +37,7 @@ const Select: React.FC<SelectProps> = ({
         ))}
       </select>
       <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400">
-        <img
-          src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/bvauf8h6_expires_30_days.png"
-          className="w-3 h-[15px] rounded-sm object-fill"
-        />
+        <ChevronDown className="w-4 h-4" aria-hidden="true" />
       </span>
     </div>
   );

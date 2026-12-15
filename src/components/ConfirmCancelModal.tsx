@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import PrimaryButton from "./Button/PrimaryButton";
 import { SecondaryButton } from "./Button/SecondaryButton";
 
@@ -15,12 +16,14 @@ const ConfirmCancelModal = ({ orderName, onClose, onConfirm }: ConfirmCancelModa
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-gray-700">
           <span className="text-white text-lg font-bold">Confirm Cancel</span>
-          <img
-            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/73d3cc65_expires_30_days.png"
-            className="w-11 h-11 object-fill cursor-pointer"
+          <button
+            type="button"
             onClick={onClose}
-            alt="Close"
-          />
+            aria-label="Close"
+            className="w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
         </div>
 
         {/* Body */}

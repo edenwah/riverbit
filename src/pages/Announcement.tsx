@@ -1,3 +1,5 @@
+import { FaDiscord, FaXTwitter, FaTelegram, FaGithub } from "react-icons/fa6";
+import { Search } from "lucide-react";
 import {useEffect, useRef, useState} from "react";
 import RiverbitLogo from "../components/RiverbitLogo";
 import DesktopNav from "../components/DesktopNav";
@@ -129,10 +131,7 @@ const Announcement = () => {
 											placeholder="Search..."
 											className="flex-1 bg-transparent text-[#ADAEBC] text-base outline-none"
 										/>
-										<img
-											src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/ve4zl4a6_expires_30_days.png"
-											className="w-4 h-6 rounded-md object-fill ml-2"
-										/>
+										<Search className="w-4 h-4 ml-2 shrink-0 text-[#ADAEBC]" aria-hidden="true" />
 									</div>
 									<span className="text-white text-lg font-bold" >
 										{"Announcements"}
@@ -160,10 +159,7 @@ const Announcement = () => {
 									</div>
 									<div className="w-full flex flex-col items-start gap-3">
 										<div className="w-full flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg">
-											<img
-												src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/46x3x7zg_expires_30_days.png"} 
-												className="w-6 h-6 rounded-lg object-fill"
-											/>
+											<FaDiscord className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 											<input
 												placeholder={"Discord"}
 												value={input1}
@@ -172,10 +168,7 @@ const Announcement = () => {
 											/>
 										</div>
 										<div className="w-full flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg">
-											<img
-												src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/9fr0ws12_expires_30_days.png"} 
-												className="w-6 h-6 rounded-lg object-fill"
-											/>
+											<FaXTwitter className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 											<input
 												placeholder={"X"}
 												value={input2}
@@ -184,10 +177,7 @@ const Announcement = () => {
 											/>
 										</div>
 										<div className="w-full flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg">
-											<img
-												src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/5prdw6in_expires_30_days.png"} 
-												className="w-6 h-6 rounded-lg object-fill"
-											/>
+											<FaTelegram className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 											<input
 												placeholder={"Telegram"}
 												value={input3}
@@ -196,10 +186,7 @@ const Announcement = () => {
 											/>
 										</div>
 										<div className="w-full flex items-center bg-[#0D1117] p-3 gap-3 rounded-lg">
-											<img
-												src={"https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/mjaepjda_expires_30_days.png"} 
-												className="w-6 h-6 rounded-lg object-fill"
-											/>
+											<FaGithub className="w-6 h-6 shrink-0 text-white" aria-hidden="true" />
 											<input
 												placeholder={"GitHub"}
 												value={input4}

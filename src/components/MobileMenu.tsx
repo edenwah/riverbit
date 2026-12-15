@@ -1,3 +1,4 @@
+import { ChevronDown, LogOut } from "lucide-react";
 import React, {useState} from "react";
 import { Link, useLocation } from "react-router-dom";
 import PrimaryButton from "./Button/PrimaryButton";
@@ -118,10 +119,9 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                 type="button"
               >
                 <span>More</span>
-                <img
-                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/wo9zz3y5_expires_30_days.png"
-                  className={`w-3 h-[15px] object-fill transform transition-transform ${showMore ? "rotate-180" : ""}`}
-                  alt="More"
+                <ChevronDown
+                  className={`w-4 h-4 text-zinc-400 transition-transform ${showMore ? "rotate-180" : ""}`}
+                  aria-hidden="true"
                 />
               </button>
 
@@ -224,10 +224,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                 }}
                 size="medium"
                 icon={
-                  <img
-                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/7ru13dyc_expires_30_days.png"
-                    className="w-5 h-5 object-fill"
-                  />
+                  <LogOut className="w-5 h-5 text-white" aria-hidden="true" />
                 }
               >
                 Disconnect Wallet

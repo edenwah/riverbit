@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import PercentSlider from "./PercentSlider";
+import { ChevronDown } from "lucide-react";
 
 type AmountInputProps = {
   value: number;
@@ -55,17 +56,11 @@ const AmountInput: React.FC<AmountInputProps> = ({
             className="w-full text-white bg-transparent text-base py-[3px] border-0"
           />
 
-          <div className="flex shrink-0 items-center gap-1.5 rounded">
+          <div className="relative flex shrink-0 items-center gap-1.5 rounded">
             <select
               value={localAsset}
               onChange={(e) => setLocalAsset(e.target.value)}
               className="bg-zinc-700 text-zinc-400 text-sm font-bold px-4 py-2 rounded appearance-none pr-8"
-              style={{
-                backgroundImage: `url('https://storage.googleapis.com/tagjs-prod.appspot.com/v1/ZlYhP85oka/bvauf8h6_expires_30_days.png')`,
-                backgroundRepeat: "no-repeat",
-                backgroundPosition: "right 0.5rem center",
-                backgroundSize: "12px 15px",
-              }}
             >
               {derivedAssets.map((asset) => (
                 <option key={asset} value={asset}>
@@ -73,6 +68,10 @@ const AmountInput: React.FC<AmountInputProps> = ({
                 </option>
               ))}
             </select>
+            <ChevronDown
+              className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-400"
+              aria-hidden="true"
+            />
           </div>
         </div>
 
