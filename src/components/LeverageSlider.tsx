@@ -26,7 +26,7 @@ const LeverageSlider: React.FC<LeverageSliderProps> = ({ value, onChange }) => {
         step={1}
         value={currentIndex}
         onChange={handleSliderChange}
-        className="w-full accent-fuchsia-800 h-2 rounded-lg appearance-none bg-zinc-700"
+        className="w-full accent-primary h-2 rounded-lg appearance-none bg-zinc-700"
       />
 
       {/* Shortcut buttons */}
@@ -37,7 +37,7 @@ const LeverageSlider: React.FC<LeverageSliderProps> = ({ value, onChange }) => {
             type="button"
             className={`w-full flex flex-col items-center py-[11px] px-2 rounded ${
               value === lev
-                ? "border-2 border-fuchsia-800 font-bold text-white bg-[#0D1117]"
+                ? "border-2 border-primary font-bold text-white bg-[#0D1117]"
                 : "border border-[#30363D] text-white bg-[#0D1117]"
             }`}
             onClick={() => onChange(lev)}

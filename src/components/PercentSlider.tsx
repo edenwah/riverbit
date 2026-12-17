@@ -22,7 +22,7 @@ const PercentSlider: React.FC<PercentSliderProps> = ({ value, maxAmount, onChang
         step={1}
         value={value}
         onChange={handleSliderChange}
-        className="w-full accent-fuchsia-800 h-2 rounded-lg appearance-none bg-zinc-700 my-2"
+        className="w-full accent-primary h-2 rounded-lg appearance-none bg-zinc-700 my-2"
       />
 
       <div className="flex justify-between gap-2 w-full mt-1">
@@ -32,7 +32,7 @@ const PercentSlider: React.FC<PercentSliderProps> = ({ value, maxAmount, onChang
             type="button"
             className={`py-[11px] w-full rounded-sm border ${
               value === percent
-                ? "border-2 border-fuchsia-800 font-bold"
+                ? "border-2 border-primary font-bold"
                 : "border border-[#30363D]"
             } bg-zinc-900 text-white text-sm`}
             onClick={() => {

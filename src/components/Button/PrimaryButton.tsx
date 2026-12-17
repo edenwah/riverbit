@@ -39,14 +39,14 @@ const PrimaryButton: React.FC<PrimaryButtonProps> = ({
 
   return (
     <button
-      className={`w-full flex flex-1 justify-center items-center gap-2 bg-fuchsia-800 rounded-sm border-0 ${sizeClasses}${
+      className={`w-full flex flex-1 justify-center items-center gap-2 bg-primary rounded-sm border-0 ${sizeClasses}${
         disabled ? "opacity-50 cursor-not-allowed" : ""
       }`}
       onClick={handleClick}
       disabled={disabled} 
     >
       {icon && <span className="flex items-center">{icon}</span>}
-      <span className="text-white font-bold text-center">
+      <span className="text-on-primary font-bold text-center">
         {children}
       </span>
     </button>

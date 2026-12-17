@@ -106,7 +106,7 @@ const Announcement = () => {
 										<span className="text-[#8B949E] text-sm" >
 											{"System Status:"}
 										</span>
-										<span className="text-[#2DA44E] text-sm font-bold" >
+										<span className="text-primary text-sm font-bold" >
 											{"Normal"}
 										</span>
 									</div>
@@ -137,7 +137,7 @@ const Announcement = () => {
 										{"Announcements"}
 									</span>
 									<div className="flex flex-col items-start gap-3">
-										<span className="text-[#92318D] text-sm font-bold" >
+										<span className="text-primary text-sm font-bold" >
 											{"All"}
 										</span>
 										<span className="text-[#8B949E] text-sm" >
@@ -283,7 +283,7 @@ const Announcement = () => {
 										<span className="text-[#8B949E] text-sm">{item.description}</span>
 									</div>
 									<div className="flex flex-col items-start mt-2">
-										<span className="text-[#92318D] text-sm font-bold cursor-pointer">{"View Details"}</span>
+										<span className="text-primary text-sm font-bold cursor-pointer">{"View Details"}</span>
 									</div>
 									</div>
 								))}
@@ -302,9 +302,9 @@ const Announcement = () => {
 												{"Previous"}
 											</span>
 										</button>
-										<button className="flex flex-col shrink-0 items-start bg-[#92318D] text-left py-2.5 px-[18px] rounded-lg border-0"
+										<button className="flex flex-col shrink-0 items-start bg-primary text-left py-2.5 px-[18px] rounded-lg border-0"
 											onClick={()=>alert("Pressed!")}>
-											<span className="text-white text-base font-bold" >
+											<span className="text-on-primary text-base font-bold" >
 												{"Next"}
 											</span>
 										</button>

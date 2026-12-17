@@ -169,7 +169,7 @@ const RiverPool = () => {
 												<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 													{"Last Month’s Yield"}
 												</span>
-												<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+												<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 													{"385.2%"}
 												</span>
 											</div>
@@ -324,9 +324,9 @@ const RiverPool = () => {
 										</div>
 									</div>
 								</div>
-								<div className="flex flex-col items-start self-stretch py-4 rounded-lg border-l-4 border-solid border-fuchsia-800" 
+								<div className="flex flex-col items-start self-stretch py-4 rounded-lg border-l-4 border-solid border-primary" 
 									style={{
-										background: "linear-gradient(180deg, #92318D33, #00000000)"
+										background: "linear-gradient(180deg, rgba(14, 236, 188, 0.2), #00000000)"
 									}}>
 									<span className="text-white text-base font-bold ml-5" >
 										{"Seat #12 Activated"}
@@ -436,7 +436,7 @@ const RiverPool = () => {
 													network: "Arbitrum",
 													tx: "0x8a…9f",
 													status: "Confirmed",
-													statusColor: "#2DA44E",
+													statusColor: "#0EECBC",
 													},
 												].map((row, idx) => (
 													<tr key={idx} className="text-sm border-b border-[#30363D]">
@@ -589,7 +589,7 @@ const RiverPool = () => {
 												<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 													{"30-Day Annualised Yield"}
 												</span>
-												<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+												<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 													{"30%"}
 												</span>
 											</div>
@@ -747,9 +747,9 @@ const RiverPool = () => {
 										</div>
 									</div>
 								</div>
-								<div className="flex flex-col items-start self-stretch py-4 rounded-lg border-l-4 border-solid border-fuchsia-800" 
+								<div className="flex flex-col items-start self-stretch py-4 rounded-lg border-l-4 border-solid border-primary" 
 									style={{
-										background: "linear-gradient(180deg, #92318D33, #00000000)"
+										background: "linear-gradient(180deg, rgba(14, 236, 188, 0.2), #00000000)"
 									}}>
 									<span className="text-white text-base font-bold ml-5" >
 										{"Seat #12 Activated"}
@@ -859,7 +859,7 @@ const RiverPool = () => {
 												network: "Arbitrum",
 												tx: "0xab…cd",
 												status: "Confirmed",
-												statusColor: "#2DA44E",
+												statusColor: "#0EECBC",
 											},
 											{
 												time: "2025-09-04",

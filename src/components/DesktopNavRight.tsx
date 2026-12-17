@@ -112,7 +112,7 @@ export default function DesktopNavRight({ language, setLanguage }: DesktopNavRig
                   <button
                     key={lang}
                     className={`w-full text-left px-4 py-2 hover:bg-zinc-800 text-sm ${
-                      language === lang ? "text-fuchsia-400 font-bold" : "text-white"
+                      language === lang ? "text-primary font-bold" : "text-white"
                     }`}
                     onClick={() => {
                       setLanguage(lang);
@@ -207,7 +207,7 @@ export default function DesktopNavRight({ language, setLanguage }: DesktopNavRig
                   <button
                     key={lang}
                     className={`w-full text-left px-4 py-2 hover:bg-zinc-800 text-sm ${
-                      language === lang ? "text-fuchsia-400 font-bold" : "text-white"
+                      language === lang ? "text-primary font-bold" : "text-white"
                     }`}
                     onClick={() => {
                       setLanguage(lang);

@@ -16,7 +16,7 @@ const ToggleButton: React.FC<ToggleButtonProps> = ({ label, value, onChange }) =
       <span className="text-[#C9D1D9] text-sm">{label}</span>
       <div
         className={`shrink-0 flex items-center transition-colors duration-200 rounded-full ${
-          value ? "bg-fuchsia-800" : "bg-zinc-700"
+          value ? "bg-primary" : "bg-zinc-700"
         } py-0.5 pl-2 pr-0.5`}
         style={{ width: 48, height: 28 }}
       >

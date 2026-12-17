@@ -47,7 +47,7 @@ const Tabs: React.FC<TabsProps> = ({ tabs, activeTab, onTabChange }) => {
     <div className="text-nowrap relative flex border-b border-[#30363D]" ref={containerRef}>
       {/* Sliding underline */}
       <div
-        className="absolute bottom-0 h-[2px] bg-[#92318D] transition-all duration-300 ease-in-out"
+        className="absolute bottom-0 h-[2px] bg-primary transition-all duration-300 ease-in-out"
         style={{ left: underlineStyle.left, width: underlineStyle.width }}
       />
 

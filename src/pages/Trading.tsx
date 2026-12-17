@@ -137,7 +137,7 @@ const Trading = () => {
         {
             time: "9/12/2025 16:41:34",
             coin: "HYPE",
-            direction: { text: "Open Long", color: "text-[#2DA44E]" },
+            direction: { text: "Open Long", color: "text-primary" },
             price: "55.116",
             size: "8.09 HYPE",
             tradeValue: "445.89 USDC",
@@ -167,7 +167,7 @@ const Trading = () => {
         {
             time: "9/12/2025 10:08:55",
             coin: "SOL",
-            direction: { text: "Close Short", color: "text-[#2DA44E]" },
+            direction: { text: "Close Short", color: "text-primary" },
             price: "145.30",
             size: "20 SOL",
             tradeValue: "2906.00 USDC",
@@ -177,7 +177,7 @@ const Trading = () => {
         {
             time: "9/12/2025 08:45:21",
             coin: "xAAPL",
-            direction: { text: "Open Long", color: "text-[#2DA44E]" },
+            direction: { text: "Open Long", color: "text-primary" },
             price: "227.10",
             size: "110 xAAPL",
             tradeValue: "24981.00 USDC",
@@ -207,7 +207,7 @@ const Trading = () => {
         {
             time: "9/11/2025 15:55:30",
             coin: "DOGE",
-            direction: { text: "Close Short", color: "text-[#2DA44E]" },
+            direction: { text: "Close Short", color: "text-primary" },
             price: "0.0825",
             size: "10000 DOGE",
             tradeValue: "825.00 USDC",
@@ -222,15 +222,15 @@ const Trading = () => {
             time: "9/12/2025 17:00:00",
             coin: "HYPE",
             size: "8.09 HYPE",
-            side: { text: "Long", color: "text-[#2DA44E]" },
-            payment: { text: "$0.0012", color: "text-[#2DA44E]" },
+            side: { text: "Long", color: "text-primary" },
+            payment: { text: "$0.0012", color: "text-primary" },
             rate: "-0.0003%",
         },
         {
             time: "9/12/2025 13:00:00",
             coin: "BTC",
             size: "0.05 BTC",
-            side: { text: "Long", color: "text-[#2DA44E]" },
+            side: { text: "Long", color: "text-primary" },
             payment: { text: "-$0.85", color: "text-[#CF222E]" },
             rate: "0.0012%",
         },
@@ -239,7 +239,7 @@ const Trading = () => {
             coin: "ETH",
             size: "1.5 ETH",
             side: { text: "Short", color: "text-[#CF222E]" },
-            payment: { text: "$0.45", color: "text-[#2DA44E]" },
+            payment: { text: "$0.45", color: "text-primary" },
             rate: "-0.0008%",
         },
         {
@@ -247,14 +247,14 @@ const Trading = () => {
             coin: "SOL",
             size: "20 SOL",
             side: { text: "Short", color: "text-[#CF222E]" },
-            payment: { text: "$0.32", color: "text-[#2DA44E]" },
+            payment: { text: "$0.32", color: "text-primary" },
             rate: "-0.0005%",
         },
         {
             time: "9/12/2025 01:00:00",
             coin: "xAAPL",
             size: "110 xAAPL",
-            side: { text: "Long", color: "text-[#2DA44E]" },
+            side: { text: "Long", color: "text-primary" },
             payment: { text: "-$3.25", color: "text-[#CF222E]" },
             rate: "0.0015%",
         },
@@ -262,7 +262,7 @@ const Trading = () => {
             time: "9/11/2025 21:00:00",
             coin: "AVAX",
             size: "50 AVAX",
-            side: { text: "Long", color: "text-[#2DA44E]" },
+            side: { text: "Long", color: "text-primary" },
             payment: { text: "-$0.18", color: "text-[#CF222E]" },
             rate: "0.0009%",
         },
@@ -271,7 +271,7 @@ const Trading = () => {
             coin: "LINK",
             size: "200 LINK",
             side: { text: "Short", color: "text-[#CF222E]" },
-            payment: { text: "$0.28", color: "text-[#2DA44E]" },
+            payment: { text: "$0.28", color: "text-primary" },
             rate: "-0.0007%",
         },
         {
@@ -279,7 +279,7 @@ const Trading = () => {
             coin: "DOGE",
             size: "10000 DOGE",
             side: { text: "Short", color: "text-[#CF222E]" },
-            payment: { text: "$0.08", color: "text-[#2DA44E]" },
+            payment: { text: "$0.08", color: "text-primary" },
             rate: "-0.0002%",
         },
     ]);
@@ -316,7 +316,7 @@ const Trading = () => {
             time: "9/12/2025 14:15:32",
             type: "Limit",
             coin: "BTC",
-            direction: { text: "Buy Long", color: "text-[#2DA44E]" },
+            direction: { text: "Buy Long", color: "text-primary" },
             size: "0.1 / 0.1",
             orderValue: "$6,400",
             trigger: "64000.00",
@@ -342,7 +342,7 @@ const Trading = () => {
             time: "9/12/2025 10:22:11",
             type: "Stop Loss Market",
             coin: "SOL",
-            direction: { text: "Close Short", color: "text-[#2DA44E]" },
+            direction: { text: "Close Short", color: "text-primary" },
             size: "-- / --",
             orderValue: "--",
             trigger: "Market /Price < 140",
@@ -355,7 +355,7 @@ const Trading = () => {
             time: "9/12/2025 08:45:21",
             type: "Market",
             coin: "xAAPL",
-            direction: { text: "Buy Long", color: "text-[#2DA44E]" },
+            direction: { text: "Buy Long", color: "text-primary" },
             size: "110 / 110",
             orderValue: "$24,981.00",
             trigger: "Market",
@@ -405,20 +405,20 @@ const Trading = () => {
         price: "Market / Price > 60",
         reduceOnly: "Yes",
         tpSl: "--",
-        action: { text: "Cancel", color: "text-fuchsia-800" },
+        action: { text: "Cancel", color: "text-primary" },
     },
     {
         id: 2,
         time: "9/12/2025 17:32:05",
         type: "Limit Buy",
         coin: "ETH",
-        direction: { text: "Open Long", color: "text-[#2DA44E]" },
+        direction: { text: "Open Long", color: "text-primary" },
         size: "0.5 / 0.5",
         orderValue: "$227.20",
         price: "$227.20",
         reduceOnly: "No",
         tpSl: "--",
-        action: { text: "Cancel", color: "text-fuchsia-800" },
+        action: { text: "Cancel", color: "text-primary" },
     },
     ];
 
@@ -825,7 +825,7 @@ const Trading = () => {
                                                                                     </td>
                                                                                     <td className="px-4 py-2">{row.leverage}</td>
                                                                                     <td className="px-4 py-2 font-bold">{row.price}</td>
-                                                                                    <td className="px-4 py-2 text-[#2DA44E]">{row.change}</td>
+                                                                                    <td className="px-4 py-2 text-primary">{row.change}</td>
                                                                                     <td className="px-4 py-2">{row.funding}</td>
                                                                                     <td className="px-4 py-2">{row.volume}</td>
                                                                                     <td className="px-4 py-2">{row.oi}</td>
@@ -928,7 +928,7 @@ const Trading = () => {
                                                 <span className="text-zinc-400 text-xs" >
                                                     {"Funding Rate"}
                                                 </span>
-                                                <span className="text-[#2DA44E] text-sm font-bold " >
+                                                <span className="text-primary text-sm font-bold " >
                                                     {"0.1300%"}
                                                 </span>
                                             </div>
@@ -1162,7 +1162,7 @@ const Trading = () => {
                                                     <td className="py-2 px-2">
                                                         <div className="flex flex-wrap gap-2">
                                                         <span>{row.pnl.value}</span>
-                                                        <div className="inline-flex bg-[#22C55E1A] py-1 px-2 rounded text-[#2DA44E] text-[10px] font-bold">
+                                                        <div className="inline-flex bg-primary/10 py-1 px-2 rounded text-primary text-[10px] font-bold">
                                                             {row.pnl.roe}
                                                         </div>
                                                         </div>
@@ -1241,7 +1241,7 @@ const Trading = () => {
                                                     </td>
 
                                                     {/* Actions */}
-                                                    <td className="py-2 px-2 font-bold text-fuchsia-800 gap-2">
+                                                    <td className="py-2 px-2 font-bold text-primary gap-2">
                                                         <button className="py-2 mr-4"
                                                         onClick={() => {
                                                             setModalCoin(row.coin);
@@ -1317,7 +1317,7 @@ const Trading = () => {
                                     {/* Close All button */}
                                     <div className="flex justify-end mt-3">
                                         <button
-                                        className="bg-fuchsia-800 w-[100px] py-3.5 rounded-md text-white font-bold"
+                                        className="bg-primary w-[100px] py-3.5 rounded-md text-on-primary font-bold"
                                         onClick={() => setShowCloseAllModal(true)}
                                         >
                                         Close All
@@ -1424,7 +1424,7 @@ const Trading = () => {
                                     
                                     {/* View All button */}
                                     <div className="flex justify-end mt-3">
-                                        <button className="bg-fuchsia-800 w-[100px] py-3.5 rounded-md text-white font-bold">View All</button>
+                                        <button className="bg-primary w-[100px] py-3.5 rounded-md text-on-primary font-bold">View All</button>
                                     </div>
 
                                     {/* Adjust Order Modal */}
@@ -1498,7 +1498,7 @@ const Trading = () => {
                                                     <td className="py-2 px-2">{row.fee}</td>
                                                     <td className="py-2 px-2">{row.pnl}</td>
                                                     {/* Actions */}
-                                                    <td className="py-2 px-2 font-bold text-fuchsia-800 gap-2">
+                                                    <td className="py-2 px-2 font-bold text-primary gap-2">
                                                         <button className="py-2"
                                                         onClick={() => {
                                                             setModalCoin(row.coin);
@@ -1527,13 +1527,13 @@ const Trading = () => {
                                     {/* Buttons */}
                                     <div className="flex justify-end mt-3 gap-4">
                                         <button
-                                        className="bg-fuchsia-800 py-3.5 px-[19px] rounded-md text-white font-bold"
+                                        className="bg-primary py-3.5 px-[19px] rounded-md text-on-primary font-bold"
                                         onClick={() => setShowAllTradeHistory(!showAllTradeHistory)}
                                         >
                                         {showAllTradeHistory ? "Show Less" : "View All"}
                                         </button>
                                         <button
-                                        className="bg-fuchsia-800 py-3.5 px-4 rounded-md text-white font-bold"
+                                        className="bg-primary py-3.5 px-4 rounded-md text-on-primary font-bold"
                                         onClick={() => {
                                             // Convert trade history to CSV
                                             const headers = ["Time", "Coin", "Direction", "Price", "Size", "Trade Value", "Fee", "Closed PNL"];
@@ -1602,13 +1602,13 @@ const Trading = () => {
                                     {/* Buttons */}
                                     <div className="flex justify-end mt-3 gap-4">
                                         <button
-                                        className="bg-fuchsia-800 py-3.5 px-[19px] rounded-md text-white font-bold"
+                                        className="bg-primary py-3.5 px-[19px] rounded-md text-on-primary font-bold"
                                         onClick={() => setShowAllFundingHistory(!showAllFundingHistory)}
                                         >
                                         {showAllFundingHistory ? "Show Less" : "View All"}
                                         </button>
                                         <button
-                                        className="bg-fuchsia-800 py-3.5 px-4 rounded-md text-white font-bold"
+                                        className="bg-primary py-3.5 px-4 rounded-md text-on-primary font-bold"
                                         onClick={() => {
                                             // Convert funding history to CSV
                                             const headers = ["Time", "Coin", "Size", "Position Side", "Payment", "Rate"];
@@ -1685,7 +1685,7 @@ const Trading = () => {
                                     {/* Buttons */}
                                     <div className="flex justify-end mt-3">
                                         <button
-                                        className="bg-fuchsia-800 py-3.5 px-[19px] rounded-md text-white font-bold"
+                                        className="bg-primary py-3.5 px-[19px] rounded-md text-on-primary font-bold"
                                         onClick={() => setShowAllOrderHistory(!showAllOrderHistory)}
                                         >
                                         {showAllOrderHistory ? "Show Less" : "View All"}
@@ -1726,7 +1726,7 @@ const Trading = () => {
                             {/* AI Trading Toggle */}
                             <button
                                 className={`text-nowrap flex-1 flex flex-col items-center justify-center text-center bg-zinc-950 py-3 px-2 rounded-sm border ${
-                                    showAIWidget ? "border-fuchsia-800 border-2" : "border-[#30363D]"
+                                    showAIWidget ? "border-primary border-2" : "border-[#30363D]"
                                 } border-solid`}
                                 onClick={() => setShowAIWidget((prev) => !prev)}
                             >
@@ -1757,7 +1757,7 @@ const Trading = () => {
                                                         type="button"
                                                         className={`w-full py-3 flex flex-col items-center rounded-sm transition-all
                                                             ${input1 !== "Sell / Short"
-                                                                ? "bg-[#2DA44E33] text-[#2DA44E]"
+                                                                ? "bg-primary/20 text-primary"
                                                                 : "bg-transparent text-zinc-400"
                                                             }`}
                                                         onClick={() => onChangeInput1("Buy / Long")}
@@ -1969,7 +1969,7 @@ const Trading = () => {
                                                         type="button"
                                                         className={`w-full py-3 flex flex-col items-center rounded-sm transition-all
                                                             ${input1 !== "Sell / Short"
-                                                                ? "bg-[#2DA44E33] text-[#2DA44E]"
+                                                                ? "bg-primary/20 text-primary"
                                                                 : "bg-transparent text-zinc-400"
                                                             }`}
                                                         onClick={() => onChangeInput1("Buy / Long")}
@@ -2173,7 +2173,7 @@ const Trading = () => {
                                                         type="button"
                                                         className={`w-full py-3 flex flex-col items-center rounded-sm transition-all
                                                             ${input1 !== "Sell / Short"
-                                                                ? "bg-[#2DA44E33] text-[#2DA44E]"
+                                                                ? "bg-primary/20 text-primary"
                                                                 : "bg-transparent text-zinc-400"
                                                             }`}
                                                         onClick={() => onChangeInput1("Buy / Long")}

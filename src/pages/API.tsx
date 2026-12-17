@@ -108,7 +108,7 @@ const API = () => {
 										<span className="text-[#8B949E] text-sm" >
 											{"System Status:"}
 										</span>
-										<span className="text-[#2DA44E] text-sm font-bold" >
+										<span className="text-primary text-sm font-bold" >
 											{"Normal"}
 										</span>
 									</div>
@@ -129,9 +129,9 @@ const API = () => {
 									{"Actions"}
 								</span>
 								<div className="flex flex-col lg:flex-row gap-4 w-full">
-									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg" style={{ backgroundColor: "#92318D" }}>
-										<KeyRound className="w-7 h-7 mx-auto text-white" aria-hidden="true" />
-										<span className="text-white text-sm font-bold text-center">Create API Key</span>
+									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg" style={{ backgroundColor: "rgb(14, 236, 188)" }}>
+										<KeyRound className="w-7 h-7 mx-auto text-on-primary" aria-hidden="true" />
+										<span className="text-on-primary text-sm font-bold text-center">Create API Key</span>
 									</div>
 
 									<div className="w-full lg:w-1/4 flex flex-col p-8 gap-4 rounded-lg border border-[#30363D]" style={{ backgroundColor: "#0D1117" }}>
@@ -166,7 +166,7 @@ const API = () => {
 											{"API Key Management"}
 										</span>
 										<div className="flex flex-col items-start gap-3">
-											<span className="text-[#92318D] text-sm font-bold" >
+											<span className="text-primary text-sm font-bold" >
 												{"All"}
 											</span>
 											<span className="text-[#8B949E] text-sm" >
@@ -277,7 +277,7 @@ const API = () => {
 												name: "Trading Bot",
 												permissions: "Read, Trade, Withdraw",
 												status: "Active",
-												statusColor: "bg-[#2DA44E]",
+												statusColor: "bg-primary",
 												created: "2025-08-15",
 												lastUsed: "2025-09-06 16:23",
 												},
@@ -286,7 +286,7 @@ const API = () => {
 												name: "Portfolio Tracker",
 												permissions: "Read",
 												status: "Active",
-												statusColor: "bg-[#2DA44E]",
+												statusColor: "bg-primary",
 												created: "2025-08-10",
 												lastUsed: "2025-09-06 15:45",
 												},
@@ -295,7 +295,7 @@ const API = () => {
 												name: "Risk Management",
 												permissions: "Read, Trade",
 												status: "Active",
-												statusColor: "bg-[#2DA44E]",
+												statusColor: "bg-primary",
 												created: "2025-07-22",
 												lastUsed: "2025-09-06 14:20",
 												},
@@ -313,7 +313,7 @@ const API = () => {
 												name: "Arbitrage Bot",
 												permissions: "Read, Trade",
 												status: "Active",
-												statusColor: "bg-[#2DA44E]",
+												statusColor: "bg-primary",
 												created: "2025-06-18",
 												lastUsed: "2025-09-06 16:18",
 												},
@@ -322,7 +322,7 @@ const API = () => {
 												name: "Market Maker",
 												permissions: "Read, Trade",
 												status: "Active",
-												statusColor: "bg-[#2DA44E]",
+												statusColor: "bg-primary",
 												created: "2025-06-01",
 												lastUsed: "2025-09-06 16:25",
 												},

@@ -18,7 +18,7 @@ const CategoryTab: React.FC<CategoryTabProps> = ({ tabs, activeTab, onTabChange 
           key={tab}
           className={`px-3 py-3 w-full rounded transition ${
             activeTab === tab
-              ? "bg-fuchsia-800 text-white font-bold"
+              ? "bg-primary text-on-primary font-bold"
               : "bg-transparent text-zinc-400"
           }`}
           onClick={() => onTabChange(tab)}

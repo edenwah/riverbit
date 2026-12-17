@@ -182,7 +182,7 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
             <div className="rounded-lg border border-dashed border-[#30363D] bg-zinc-900/40 p-4 text-center">
               <p className="text-sm text-zinc-300">请连接钱包以进行取款操作。</p>
               <button
-                className="mt-3 w-full rounded-md bg-fuchsia-700 py-2 text-sm font-semibold text-white transition hover:bg-fuchsia-600 disabled:opacity-60"
+                className="mt-3 w-full rounded-md bg-primary py-2 text-sm font-semibold text-on-primary transition hover:bg-primary-hover disabled:opacity-60"
                 onClick={handleConnect}
                 disabled={isConnecting}
               >
@@ -210,7 +210,7 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
                       onClick={() => setSelectedToken(token.symbol)}
                       className={`rounded-md border px-3 py-2 text-sm transition ${
                         selectedToken === token.symbol
-                          ? 'border-fuchsia-500 bg-fuchsia-500/20 text-white'
+                          ? 'border-primary bg-primary/20 text-white'
                           : 'border-[#30363D] bg-zinc-900/60 text-zinc-300 hover:border-zinc-600'
                       }`}
                     >
@@ -232,7 +232,7 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
                     setError(null);
                   }}
                   placeholder="请输入金额"
-                  className="mt-2 w-full rounded-md border border-[#30363D] bg-zinc-900/60 px-3 py-2 text-sm text-white placeholder:text-zinc-500 focus:border-fuchsia-500 focus:outline-none"
+                  className="mt-2 w-full rounded-md border border-[#30363D] bg-zinc-900/60 px-3 py-2 text-sm text-white placeholder:text-zinc-500 focus:border-primary focus:outline-none"
                 />
                 <p className="mt-1 text-xs text-zinc-500">
                   DEX 可用余额：
@@ -274,14 +274,14 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
                   href={formatExplorerTxUrl(txHash)}
                   target="_blank"
                   rel="noreferrer"
-                  className="block rounded-md border border-fuchsia-500/30 bg-fuchsia-500/10 px-3 py-2 text-xs text-fuchsia-200 transition hover:border-fuchsia-400"
+                  className="block rounded-md border border-primary/30 bg-primary/10 px-3 py-2 text-xs text-primary transition hover:border-primary"
                 >
                   查看交易：{txHash.slice(0, 10)}…
                 </a>
               )}
 
               <button
-                className="w-full rounded-md bg-fuchsia-700 py-2.5 text-sm font-semibold text-white transition hover:bg-fuchsia-600 disabled:opacity-50"
+                className="w-full rounded-md bg-primary py-2.5 text-sm font-semibold text-on-primary transition hover:bg-primary-hover disabled:opacity-50"
                 onClick={handleWithdraw}
                 disabled={!canSubmit}
               >
@@ -289,7 +289,7 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
               </button>
 
               {status === 'success' && (
-                <div className="rounded-md border border-emerald-500/30 bg-emerald-500/10 p-3 text-sm text-emerald-200">
+                <div className="rounded-md border border-primary/30 bg-primary/10 p-3 text-sm text-primary">
                   取款交易已提交，请在区块确认后查收。
                 </div>
               )}
@@ -297,7 +297,7 @@ const WithdrawModal = ({ isOpen, onClose }: WithdrawModalProps) => {
               <div className="text-right text-xs text-zinc-500">
                 想要继续存款？
                 <button
-                  className="ml-2 text-fuchsia-400 underline-offset-2 hover:underline"
+                  className="ml-2 text-primary underline-offset-2 hover:underline"
                   onClick={() => {
                     handleClose();
                     openDepositModal();

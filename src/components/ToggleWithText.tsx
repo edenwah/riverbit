@@ -31,7 +31,7 @@ const ToggleWithText: React.FC<ToggleWithTextProps> = ({ options, value, onChang
     <div className="relative flex items-center gap-2 shrink-0 bg-[#0D1117] p-1 rounded-sm border border-[#30363D]" ref={containerRef}>
       {/* Sliding Rectangle */}
       <div
-        className="absolute top-1 bottom-1 bg-fuchsia-800 rounded-sm transition-all duration-300"
+        className="absolute top-1 bottom-1 bg-primary rounded-sm transition-all duration-300"
         style={{ left: highlightStyle.left, width: highlightStyle.width }}
       />
 
@@ -39,7 +39,7 @@ const ToggleWithText: React.FC<ToggleWithTextProps> = ({ options, value, onChang
         <button
           key={option}
           data-value={option}
-          className={`flex-1 flex flex-col items-center py-3 px-3 rounded border-0 text-sm text-white z-10`}
+          className={`flex-1 flex flex-col items-center py-3 px-3 rounded border-0 text-sm z-10 transition-colors ${value === option ? "text-on-primary font-bold" : "text-white"}`}
           onClick={() => onChange(option)}
           type="button"
         >

@@ -140,7 +140,7 @@ const ShareModal = ({
                   <div className="font-bold text-3xl">{coinName}</div>
                   <div
                     className={`px-2 py-1 text-xl rounded ${
-                      changePercent?.startsWith("-") ? "bg-[#EF44441A] text-[#F85149]" : "bg-[#22C55E1A] text-[#2DA44E]"
+                      changePercent?.startsWith("-") ? "bg-[#EF44441A] text-[#F85149]" : "bg-primary/10 text-primary"
                     }`}
                   >
                     {changePercent}
@@ -212,7 +212,7 @@ const ShareModal = ({
                       key={index}
                       className={`relative w-20 h-20 rounded overflow-hidden border-2 cursor-pointer ${
                         selectedOverlay === img
-                          ? "border-[#2DA44E]"
+                          ? "border-primary"
                           : "border-gray-600"
                       }`}
                       onClick={() => setSelectedOverlay(img)}

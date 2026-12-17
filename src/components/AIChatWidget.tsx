@@ -89,7 +89,7 @@ const AIChatWidget = ({ onClose }: AIChatWidgetProps) => {
                 key={i}
                 className={`px-3 py-2 rounded-lg max-w-[80%] ${
                   m.role === "user"
-                    ? "bg-fuchsia-700 self-end text-white"
+                    ? "bg-primary self-end text-on-primary"
                     : "bg-gray-700 self-start text-gray-200"
                 }`}
               >
@@ -117,7 +117,7 @@ const AIChatWidget = ({ onClose }: AIChatWidgetProps) => {
 
         {/* Voice Button */}
         <button
-          className="p-3 rounded-full bg-zinc-950 text-white hover:bg-fuchsia-700 focus:bg-fuchsia-700 transition"
+          className="p-3 rounded-full bg-zinc-950 text-white hover:bg-primary hover:text-on-primary focus:bg-primary focus:text-on-primary transition"
           onClick={() => {
             const SpeechRecognition =
               (window as any).SpeechRecognition ||

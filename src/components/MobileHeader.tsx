@@ -34,13 +34,12 @@ const MobileHeader: React.FC<MobileHeaderProps> = ({
     <div className="flex xl:hidden justify-between items-center self-stretch bg-zinc-900 py-3.5 px-4">
       {/* Left: Logo */}
       <div className="flex items-center gap-3">
-        <span className="flex items-center gap-2 h-8">
+        <span className="flex items-center h-8">
           <img
-            src={`${import.meta.env.BASE_URL}riverbit_square.svg`}
-            className="h-full w-auto"
-            alt=""
+            src={`${import.meta.env.BASE_URL}riverbit_logo.svg`}
+            className="h-4 w-auto"
+            alt="Riverbit"
           />
-          <span className="text-white text-base font-bold">Riverbit</span>
         </span>
       </div>
 

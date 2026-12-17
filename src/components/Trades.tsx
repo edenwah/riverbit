@@ -5,7 +5,7 @@ const Trades: React.FC = () => {
 
   // 隨機生成 mock data
   const generateMockData = () => {
-    const colors = ["text-[#2DA44E]", "text-[#F85149]"]; // green / red
+    const colors = ["text-primary", "text-[#F85149]"]; // green / red
     const now = new Date();
     return Array.from({ length: 20 }, (_, i) => {
       const price = (110500 + Math.floor(Math.random() * 100)).toFixed(2);

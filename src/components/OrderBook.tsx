@@ -85,11 +85,11 @@ export default function OrderBook({ unitGranularity }: OrderBookProps) {
           return (
             <div key={idx} className="relative flex w-full items-center text-sm text-white">
               <div
-                className="absolute left-0 top-0 h-full bg-[#22C55E1A]"
+                className="absolute left-0 top-0 h-full bg-primary/10"
                 style={{ width: barWidth }}
               />
               <div className="grid grid-cols-3 w-full relative z-10 py-2">
-                <span className="text-[#2DA44E]">{row.price}</span>
+                <span className="text-primary">{row.price}</span>
                 <span>{row.size}</span>
                 <span className="text-zinc-400">{row.total}</span>
               </div>

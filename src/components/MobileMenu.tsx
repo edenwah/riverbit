@@ -182,7 +182,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                   <div className="text-sm">
                     钱包未连接
                     <button
-                      className="mt-2 w-full rounded-sm bg-fuchsia-700 py-2 text-xs font-semibold text-white"
+                      className="mt-2 w-full rounded-sm bg-primary py-2 text-xs font-semibold text-on-primary"
                       onClick={() => void connectWallet()}
                       disabled={isConnecting}
                     >

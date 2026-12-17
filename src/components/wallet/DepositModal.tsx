@@ -255,7 +255,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
             <div className="rounded-lg border border-dashed border-[#30363D] bg-zinc-900/40 p-4 text-center">
               <p className="text-sm text-zinc-300">请先连接钱包以进行存款操作。</p>
               <button
-                className="mt-3 w-full rounded-md bg-fuchsia-700 py-2 text-sm font-semibold text-white transition hover:bg-fuchsia-600 disabled:opacity-60"
+                className="mt-3 w-full rounded-md bg-primary py-2 text-sm font-semibold text-on-primary transition hover:bg-primary-hover disabled:opacity-60"
                 onClick={handleConnect}
                 disabled={isConnecting}
               >
@@ -283,7 +283,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
                       onClick={() => setSelectedToken(token.symbol)}
                       className={`rounded-md border px-3 py-2 text-sm transition ${
                         selectedToken === token.symbol
-                          ? 'border-fuchsia-500 bg-fuchsia-500/20 text-white'
+                          ? 'border-primary bg-primary/20 text-white'
                           : 'border-[#30363D] bg-zinc-900/60 text-zinc-300 hover:border-zinc-600'
                       }`}
                     >
@@ -305,7 +305,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
                     setError(null);
                   }}
                   placeholder="请输入金额"
-                  className="mt-2 w-full rounded-md border border-[#30363D] bg-zinc-900/60 px-3 py-2 text-sm text-white placeholder:text-zinc-500 focus:border-fuchsia-500 focus:outline-none"
+                  className="mt-2 w-full rounded-md border border-[#30363D] bg-zinc-900/60 px-3 py-2 text-sm text-white placeholder:text-zinc-500 focus:border-primary focus:outline-none"
                 />
                 <p className="mt-1 text-xs text-zinc-500">
                   可用余额：
@@ -349,7 +349,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
                     </p>
                   )}
                   <button
-                    className="mt-3 w-full rounded-md border border-fuchsia-500 bg-transparent py-2 text-sm font-semibold text-fuchsia-400 transition hover:bg-fuchsia-500/20 disabled:opacity-50"
+                    className="mt-3 w-full rounded-md border border-primary bg-transparent py-2 text-sm font-semibold text-primary transition hover:bg-primary/20 disabled:opacity-50"
                     onClick={handleApprove}
                     disabled={status !== 'idle'}
                   >
@@ -369,14 +369,14 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
                   href={formatExplorerTxUrl(txHash)}
                   target="_blank"
                   rel="noreferrer"
-                  className="block rounded-md border border-fuchsia-500/30 bg-fuchsia-500/10 px-3 py-2 text-xs text-fuchsia-200 transition hover:border-fuchsia-400"
+                  className="block rounded-md border border-primary/30 bg-primary/10 px-3 py-2 text-xs text-primary transition hover:border-primary"
                 >
                   查看交易：{txHash.slice(0, 10)}…
                 </a>
               )}
 
               <button
-                className="w-full rounded-md bg-fuchsia-700 py-2.5 text-sm font-semibold text-white transition hover:bg-fuchsia-600 disabled:opacity-50"
+                className="w-full rounded-md bg-primary py-2.5 text-sm font-semibold text-on-primary transition hover:bg-primary-hover disabled:opacity-50"
                 onClick={handleDeposit}
                 disabled={!canSubmit}
               >
@@ -384,7 +384,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
               </button>
 
               {status === 'success' && (
-                <div className="rounded-md border border-emerald-500/30 bg-emerald-500/10 p-3 text-sm text-emerald-200">
+                <div className="rounded-md border border-primary/30 bg-primary/10 p-3 text-sm text-primary">
                   存款已提交至网络，资金将在区块确认后可用。
                 </div>
               )}
@@ -392,7 +392,7 @@ const DepositModal = ({ isOpen, onClose }: DepositModalProps) => {
               <div className="text-right text-xs text-zinc-500">
                 想要取款？
                 <button
-                  className="ml-2 text-fuchsia-400 underline-offset-2 hover:underline"
+                  className="ml-2 text-primary underline-offset-2 hover:underline"
                   onClick={() => {
                     handleClose();
                     openWithdrawModal();

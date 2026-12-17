@@ -97,7 +97,7 @@ const Earn = () => {
 									</div>
 									<div className="w-full flex flex-1 flex-col shrink-0 items-start bg-[#161B22] text-left py-4 gap-2 rounded-md border border-solid border-[#30363D]">
 										<span className="text-[#8B949E] text-sm ml-[21px]">Today's Points</span>
-										<span className="text-[#2DA44E] text-2xl font-bold ml-[21px]">+855</span>
+										<span className="text-primary text-2xl font-bold ml-[21px]">+855</span>
 									</div>
 									<div className="w-full flex flex-1 flex-col shrink-0 items-start bg-[#161B22] text-left py-4 gap-2 rounded-md border border-solid border-[#30363D]">
 										<span className="text-[#8B949E] text-sm ml-[21px]">Current Rank</span>
@@ -108,14 +108,14 @@ const Earn = () => {
 								<div className="lg:basis-1/2 w-full flex flex-1 flex-col bg-[#161B22] px-4 py-4 gap-2 rounded-md border border-solid border-[#30363D]">
 									<div className="flex items-center self-stretch">
 										<span className="flex-1 text-[#8B949E] text-sm text-left">Today’s Progress</span>
-										<span className="text-[#B65EAF] text-sm">8.55%</span>
+										<span className="text-primary text-sm">8.55%</span>
 									</div>
 
 									{/* Bar container */}
 									<div className="w-full bg-[#30363D] rounded-[9999px] h-2.5">
 										{/* Dynamic fill */}
 										<div
-										className="bg-[#92318D] h-2.5 rounded-[9999px]"
+										className="bg-primary h-2.5 rounded-[9999px]"
 										style={{ width: "8.55%" }} // match percentage dynamically
 										></div>
 									</div>
@@ -143,14 +143,14 @@ const Earn = () => {
 										</thead>
 										<tbody>
 										{[
-											{ rank: "1", address: "0x4f8e...2a1d", points: "3,521,087", change: "+12,847", changeColor: "#2DA44E" },
-											{ rank: "2", address: "0x7a2f...9b3c", points: "2,847,392", change: "+12,847", changeColor: "#2DA44E" },
-											{ rank: "3", address: "0x9c6b...7e4f", points: "2,193,746", change: "+12,847", changeColor: "#2DA44E" },
-											{ rank: "4", address: "0x1a3e...8f2b", points: "1,872,459", change: "+12,847", changeColor: "#2DA44E" },
-											{ rank: "5", address: "0x5d7c...4e9a", points: "1,634,281", change: "+8,392", changeColor: "#2DA44E" },
-											{ rank: "6", address: "0x8b4f...1c6d", points: "1,401,928", change: "+15,739", changeColor: "#2DA44E" },
-											{ rank: "7", address: "0x2e9a...7f3b", points: "1,287,456", change: "+6,284", changeColor: "#2DA44E" },
-											{ rank: "8", address: "0x6c1d...9e4a", points: "1,158,372", change: "+11,947", changeColor: "#2DA44E" },
+											{ rank: "1", address: "0x4f8e...2a1d", points: "3,521,087", change: "+12,847", changeColor: "#0EECBC" },
+											{ rank: "2", address: "0x7a2f...9b3c", points: "2,847,392", change: "+12,847", changeColor: "#0EECBC" },
+											{ rank: "3", address: "0x9c6b...7e4f", points: "2,193,746", change: "+12,847", changeColor: "#0EECBC" },
+											{ rank: "4", address: "0x1a3e...8f2b", points: "1,872,459", change: "+12,847", changeColor: "#0EECBC" },
+											{ rank: "5", address: "0x5d7c...4e9a", points: "1,634,281", change: "+8,392", changeColor: "#0EECBC" },
+											{ rank: "6", address: "0x8b4f...1c6d", points: "1,401,928", change: "+15,739", changeColor: "#0EECBC" },
+											{ rank: "7", address: "0x2e9a...7f3b", points: "1,287,456", change: "+6,284", changeColor: "#0EECBC" },
+											{ rank: "8", address: "0x6c1d...9e4a", points: "1,158,372", change: "+11,947", changeColor: "#0EECBC" },
 										].map((row, idx) => (
 											<tr key={idx} className="border-b border-[#30363D] text-sm">
 											<td className="py-2 px-2 text-white">{row.rank}</td>
@@ -166,11 +166,11 @@ const Earn = () => {
 										</tr>
 
 										{/* Current user row */}
-										<tr className="bg-[#92318D1A] border-2 border-solid border-[#92318D]">
-											<td className="py-2 px-2 text-[#B65EAF]">1247</td>
+										<tr className="bg-primary/10 border-2 border-solid border-primary">
+											<td className="py-2 px-2 text-primary">1247</td>
 											<td className="py-2 px-2 text-white">You</td>
 											<td className="py-2 px-2 text-white text-left">4,176</td>
-											<td className="py-2 px-2 text-[#2DA44E] text-right">+855</td>
+											<td className="py-2 px-2 text-primary text-right">+855</td>
 										</tr>
 										</tbody>
 									</table>
@@ -187,9 +187,9 @@ const Earn = () => {
 												{"Previous"}
 											</span>
 										</button>
-										<button className="flex flex-col shrink-0 items-start bg-[#92318D] text-left py-2.5 px-[18px] rounded-lg border-0"
+										<button className="flex flex-col shrink-0 items-start bg-primary text-left py-2.5 px-[18px] rounded-lg border-0"
 											onClick={()=>alert("Pressed!")}>
-											<span className="text-white text-base font-bold" >
+											<span className="text-on-primary text-base font-bold" >
 												{"Next"}
 											</span>
 										</button>

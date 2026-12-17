@@ -11,13 +11,12 @@ const RiverbitLogo: React.FC<RiverbitLogoProps> = ({ className }) => {
           key={"/trading"}
           to={"/trading"}
           >
-      <span className={`flex items-center gap-2 h-10 ${className || ""}`}>
+      <span className={`flex items-center h-10 ${className || ""}`}>
         <img
-          src={`${import.meta.env.BASE_URL}riverbit_square.svg`}
-          className="h-full w-auto"
-          alt=""
+          src={`${import.meta.env.BASE_URL}riverbit_logo.svg`}
+          className="h-5 w-auto"
+          alt="Riverbit"
         />
-        <span className="text-white text-lg font-bold">Riverbit</span>
       </span>
     </Link>
   );

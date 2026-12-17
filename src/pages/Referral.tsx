@@ -140,7 +140,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Commission Rate"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"40%"}
 											</span>
 										</div>
@@ -188,7 +188,7 @@ const Referral = () => {
 												<span className="text-[#8B949E] text-sm" >
 													{"Net Commission Withdrawn"}
 												</span>
-												<span className="text-[#2DA44E] text-base font-bold" >
+												<span className="text-primary text-base font-bold" >
 													{"$11,200"}
 												</span>
 											</div>
@@ -234,7 +234,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Total Net Profit"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"$15,600"}
 											</span>
 										</div>
@@ -242,7 +242,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Total Earned Points"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"296.8K"}
 											</span>
 										</div>
@@ -250,7 +250,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Today Earned Points"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"$4,356"}
 											</span>
 										</div>
@@ -277,7 +277,7 @@ const Referral = () => {
 														<span className="text-[#8B949E] text-sm" >
 															{"Today:"}
 														</span>
-														<span className="text-[#2DA44E] text-sm mr-[75px]" >
+														<span className="text-primary text-sm mr-[75px]" >
 															{"4,356 points ($435.6)"}
 														</span>
 													</div>
@@ -309,7 +309,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"My Active Addresses: 45 / Total: 2,250 (2.0%)"}
 											</span>
-											<span className="text-[#2DA44E] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Earned Today: 871 points"}
 											</span>
 										</div>
@@ -320,7 +320,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"My Volume: $850K / Total: $12.8M (6.67%)"}
 											</span>
-											<span className="text-[#2DA44E] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Earned Today: 3485 points"}
 											</span>
 										</div>
@@ -369,7 +369,7 @@ const Referral = () => {
 											<span className="text-white text-sm" >
 												{"$0.10 each"}
 											</span>
-											<span className="text-[#92318D] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Note: Standard Leaders share daily 4% pool but no instant rewards. Upgrade to Foundation Leader → unlock 100K points instantly."}
 											</span>
 										</div>
@@ -383,9 +383,9 @@ const Referral = () => {
 								</span>
 								<div className="flex flex-col self-stretch gap-4">
 									<div className="flex items-center self-stretch gap-2">
-										<div className="bg-[#2DA44E] w-3 h-3 rounded-[9999px]">
+										<div className="bg-primary w-3 h-3 rounded-[9999px]">
 										</div>
-										<span className="text-[#2DA44E] text-base font-bold" >
+										<span className="text-primary text-base font-bold" >
 											{"Status: Activated"}
 										</span>
 									</div>
@@ -434,12 +434,12 @@ const Referral = () => {
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Total Commission Earned:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$87,500</span>
+											<span className="text-primary text-base font-bold">$87,500</span>
 										</div>
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Points Value:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$5.4K</span>
+											<span className="text-primary text-base font-bold">$5.4K</span>
 										</div>
 									</div>
 
@@ -497,7 +497,7 @@ const Referral = () => {
 													<td className="px-4 py-3 text-white">{row.address}</td>
 													<td className="px-4 py-3 text-white">{row.volume}</td>
 													<td className="px-4 py-3 text-white">{row.rate}</td>
-													<td className="px-4 py-3 text-[#2DA44E] font-bold">{row.earnings}</td>
+													<td className="px-4 py-3 text-primary font-bold">{row.earnings}</td>
 													<td className="px-4 py-3 flex gap-2 text-nowrap">
 														<PrimaryButton size="small" onClick={() => setShowAdjustCommissionRateModal(true)}>
 														Set Rate
@@ -535,7 +535,7 @@ const Referral = () => {
 														<td className="px-4 py-3 text-white">{row.address}</td>
 														<td className="px-4 py-3 text-white">{row.volume}</td>
 														<td className="px-4 py-3 text-white">{row.rate}</td>
-														<td className="px-4 py-3 text-[#2DA44E] font-bold">{row.earnings}</td>
+														<td className="px-4 py-3 text-primary font-bold">{row.earnings}</td>
 														<td className="px-4 py-3 flex gap-2 text-nowrap">
 														<PrimaryButton size="small"  onClick={() => setShowAdjustCommissionRateModal(true)}>
 															Set Rate
@@ -616,7 +616,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Commission Rate"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"35%"}
 											</span>
 										</div>
@@ -650,7 +650,7 @@ const Referral = () => {
 												<span className="text-[#8B949E] text-sm" >
 													{"Net Commission Withdrawn"}
 												</span>
-												<span className="text-[#2DA44E] text-base font-bold" >
+												<span className="text-primary text-base font-bold" >
 													{"$6,200"}
 												</span>
 											</div>
@@ -684,7 +684,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(85 / 100) * 100}%` }}
 											/>
 											</div>
@@ -698,7 +698,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(3.2 / 5) * 100}%` }}
 											/>
 											</div>
@@ -708,11 +708,11 @@ const Referral = () => {
 										<div className="flex flex-col self-stretch gap-1">
 											<div className="flex items-center self-stretch">
 											<span className="flex-1 text-[#8B949E] text-sm">3-Day Active Users</span>
-											<span className="text-[#92318D] text-sm">21 / 20</span>
+											<span className="text-primary text-sm">21 / 20</span>
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${Math.min((21 / 20) * 100, 100)}%` }}
 											/>
 											</div>
@@ -759,9 +759,9 @@ const Referral = () => {
 									</span>
 									<div className="flex flex-col self-stretch gap-4">
 										<div className="flex items-center self-stretch gap-2">
-											<div className="bg-[#2DA44E] w-3 h-3 rounded-[9999px]">
+											<div className="bg-primary w-3 h-3 rounded-[9999px]">
 											</div>
-											<span className="text-[#2DA44E] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"Status: Activated"}
 											</span>
 										</div>
@@ -824,7 +824,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Total Net Profit"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"$8,750"}
 											</span>
 										</div>
@@ -851,7 +851,7 @@ const Referral = () => {
 														<span className="text-[#8B949E] text-sm" >
 															{"Today:"}
 														</span>
-														<span className="text-[#2DA44E] text-sm mr-[75px]" >
+														<span className="text-primary text-sm mr-[75px]" >
 															{"900 points ($90)"}
 														</span>
 													</div>
@@ -883,7 +883,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"My Active Addresses: 18 / Total: 240 (7.5%)"}
 											</span>
-											<span className="text-[#2DA44E] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Earned Today: 300 points"}
 											</span>
 										</div>
@@ -894,7 +894,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"My Volume: $480K / Total: $12.8M (3.75%)"}
 											</span>
-											<span className="text-[#2DA44E] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Earned Today: 600 points"}
 											</span>
 										</div>
@@ -932,7 +932,7 @@ const Referral = () => {
 											<span className="text-white text-sm" >
 												{"$0.10 each"}
 											</span>
-											<span className="text-[#92318D] text-sm" >
+											<span className="text-primary text-sm" >
 												{"Note: Standard Leaders share daily 4% pool but no instant rewards. Upgrade to Foundation Leader → unlock 100K points instantly."}
 											</span>
 										</div>
@@ -963,12 +963,12 @@ const Referral = () => {
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Total Commission Earned:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$15,600</span>
+											<span className="text-primary text-base font-bold">$15,600</span>
 										</div>
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Points Value:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$29.7K</span>
+											<span className="text-primary text-base font-bold">$29.7K</span>
 										</div>
 									</div>
 
@@ -1059,7 +1059,7 @@ const Referral = () => {
 												<td className="px-4 py-3 text-white">{row.address}</td>
 												<td className="px-4 py-3 text-white">{row.volume}</td>
 												<td className="px-4 py-3 text-white">{row.rate}</td>
-												<td className="px-4 py-3 text-[#2DA44E] font-bold">{row.earnings}</td>
+												<td className="px-4 py-3 text-primary font-bold">{row.earnings}</td>
 												<td className="px-4 py-3 flex gap-2 text-nowrap">
 													<PrimaryButton size="small"  onClick={() => setShowAdjustCommissionRateModal(true)}>
 													{row.action}
@@ -1143,7 +1143,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Commission Rate"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"15%"}
 											</span>
 										</div>
@@ -1151,7 +1151,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Max Rate You Can Assign:"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"12%"}
 											</span>
 										</div>
@@ -1185,7 +1185,7 @@ const Referral = () => {
 												<span className="text-[#8B949E] text-sm" >
 													{"Net Commission Withdrawn"}
 												</span>
-												<span className="text-[#2DA44E] text-base font-bold" >
+												<span className="text-primary text-base font-bold" >
 													{"$2,850"}
 												</span>
 											</div>
@@ -1216,7 +1216,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(15 / 20) * 100}%` }}
 											/>
 											</div>
@@ -1230,7 +1230,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(680.0 / 1000) * 100}%` }}
 											/>
 											</div>
@@ -1265,9 +1265,9 @@ const Referral = () => {
 									</span>
 									<div className="flex flex-col self-stretch gap-4">
 										<div className="flex items-center self-stretch gap-2">
-											<div className="bg-[#2DA44E] w-3 h-3 rounded-[9999px]">
+											<div className="bg-primary w-3 h-3 rounded-[9999px]">
 											</div>
-											<span className="text-[#2DA44E] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"Status: Activated"}
 											</span>
 										</div>
@@ -1322,7 +1322,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Total Net Profit"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"$1,250"}
 											</span>
 										</div>
@@ -1353,12 +1353,12 @@ const Referral = () => {
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Total Commission Earned:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$2,850</span>
+											<span className="text-primary text-base font-bold">$2,850</span>
 										</div>
 
 										<div className="flex items-center justify-between w-full">
 											<span className="text-[#8B949E] text-base">Points Value:</span>
-											<span className="text-[#2DA44E] text-base font-bold">$28.5K</span>
+											<span className="text-primary text-base font-bold">$28.5K</span>
 										</div>
 									</div>
 
@@ -1401,7 +1401,7 @@ const Referral = () => {
 												<td className="px-4 py-3 text-white">{row.address}</td>
 												<td className="px-4 py-3 text-white">{row.volume}</td>
 												<td className="px-4 py-3 text-white">{row.rate}</td>
-												<td className="px-4 py-3 text-[#2DA44E] font-bold">{row.earnings}</td>
+												<td className="px-4 py-3 text-primary font-bold">{row.earnings}</td>
 												<td className="px-4 py-3 flex gap-2 text-nowrap">
 													<PrimaryButton size="small" onClick={() => setShowAdjustCommissionRateModal(true)}>
 													{row.action}
@@ -1449,7 +1449,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Commission Rate"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"10%"}
 											</span>
 										</div>
@@ -1457,7 +1457,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Max Rate You Can Assign:"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"12%"}
 											</span>
 										</div>
@@ -1491,7 +1491,7 @@ const Referral = () => {
 												<span className="text-[#8B949E] text-sm" >
 													{"Net Commission Withdrawn"}
 												</span>
-												<span className="text-[#2DA44E] text-base font-bold" >
+												<span className="text-primary text-base font-bold" >
 													{"$1,250"}
 												</span>
 											</div>
@@ -1522,7 +1522,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(12 / 20) * 100}%` }}
 											/>
 											</div>
@@ -1536,7 +1536,7 @@ const Referral = () => {
 											</div>
 											<div className="self-stretch bg-[#30363D] rounded-full h-2">
 											<div
-												className="bg-[#92318D] h-2 rounded-full"
+												className="bg-primary h-2 rounded-full"
 												style={{ width: `${(450.0 / 1000) * 100}%` }}
 											/>
 											</div>
@@ -1571,9 +1571,9 @@ const Referral = () => {
 									</span>
 									<div className="flex flex-col self-stretch gap-4">
 										<div className="flex items-center self-stretch gap-2">
-											<div className="bg-[#2DA44E] w-3 h-3 rounded-[9999px]">
+											<div className="bg-primary w-3 h-3 rounded-[9999px]">
 											</div>
-											<span className="text-[#2DA44E] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"Status: Activated"}
 											</span>
 										</div>
@@ -1635,7 +1635,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm mb-[7px] mx-6" >
 												{"Total Net Profit"}
 											</span>
-											<span className="text-[#2DA44E] text-2xl font-bold mb-[3px] mx-6" >
+											<span className="text-primary text-2xl font-bold mb-[3px] mx-6" >
 												{"$1,250"}
 											</span>
 										</div>
@@ -1666,7 +1666,7 @@ const Referral = () => {
 											<span className="text-[#8B949E] text-sm" >
 												{"Commission Rate"}
 											</span>
-											<span className="text-[#92318D] text-base font-bold" >
+											<span className="text-primary text-base font-bold" >
 												{"-"}
 											</span>
 										</div>
@@ -1697,7 +1697,7 @@ const Referral = () => {
 									</div>
 									<div className="self-stretch bg-[#30363D] rounded-[9999px]">
 										<div
-											className="bg-[#92318D] h-2 rounded-full"
+											className="bg-primary h-2 rounded-full"
 											style={{ width: `${(35000 / 50000) * 100}%` }}
 										/>
 									</div>

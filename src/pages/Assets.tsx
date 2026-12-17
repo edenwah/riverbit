@@ -102,10 +102,10 @@ const Assets = () => {
 								{[
 									{ label: "Account Value", value: "$27,345.12", valueColor: "text-white" },
 									{ label: "Available Funds", value: "$12,450.00", valueColor: "text-white" },
-									{ label: "Today's P&L", value: "+$234.56", valueColor: "text-[#2DA44E]" },
+									{ label: "Today's P&L", value: "+$234.56", valueColor: "text-primary" },
 									{ label: "Position Value", value: "$14,895.12", valueColor: "text-white" },
 									{ label: "Total Points", value: "1,250,000", valueColor: "text-white" },
-									{ label: "Today's Points", value: "2,500", valueColor: "text-[#92318D]" }
+									{ label: "Today's Points", value: "2,500", valueColor: "text-primary" }
 								].map((item, idx) => (
 									<div key={idx} className="flex flex-col items-start gap-2 my-4 w-full lg:w-1/3">
 									<span className="text-[#8B949E] text-sm">{item.label}</span>
@@ -164,7 +164,7 @@ const Assets = () => {
 												<td className="px-2 py-2">
 												<button
 													className={`px-2 py-2 rounded border-0 ${
-													trade.direction === "Buy" ? "bg-[#2DA44E33] text-[#2DA44E]" : "bg-[#F8514933] text-[#F85149]"
+													trade.direction === "Buy" ? "bg-primary/20 text-primary" : "bg-[#F8514933] text-[#F85149]"
 													}`}
 													onClick={() => alert("Pressed!")}
 												>
@@ -174,7 +174,7 @@ const Assets = () => {
 												<td className="px-2 py-2">{trade.price}</td>
 												<td className="px-2 py-2">{trade.quantity}</td>
 												<td className="px-2 py-2">{trade.fee}</td>
-												<td className={`px-2 py-2 font-bold ${trade.pl.startsWith("+") ? "text-[#2DA44E]" : "text-[#F85149]"}`}>
+												<td className={`px-2 py-2 font-bold ${trade.pl.startsWith("+") ? "text-primary" : "text-[#F85149]"}`}>
 												{trade.pl}
 												</td>
 											</tr>
@@ -225,7 +225,7 @@ const Assets = () => {
 											<td
 											className={`px-2 py-2 font-bold ${
 												row.amount.startsWith("+")
-												? "text-[#2DA44E]"
+												? "text-primary"
 												: row.amount.startsWith("-")
 												? "text-[#F85149]"
 												: ""
@@ -480,7 +480,7 @@ const Assets = () => {
 											<td className="px-2 py-2">{row.time}</td>
 											<td className="px-2 py-2">{row.type}</td>
 											<td
-												className={`px-2 py-2 font-bold text-[#2DA44E]`}
+												className={`px-2 py-2 font-bold text-primary`}
 											>
 												{row.amount}
 											</td>
@@ -512,7 +512,7 @@ const Assets = () => {
 									</div>
 									<div className="flex flex-col items-end">
 										<span className="text-white text-sm font-bold">$15,234.56</span>
-										<span className="text-[#2DA44E] text-sm">+2.34%</span>
+										<span className="text-primary text-sm">+2.34%</span>
 									</div>
 								</div>
 
@@ -529,7 +529,7 @@ const Assets = () => {
 									</div>
 									<div className="flex flex-col items-end">
 										<span className="text-white text-sm font-bold">$8,765.43</span>
-										<span className="text-[#2DA44E] text-sm">+1.87%</span>
+										<span className="text-primary text-sm">+1.87%</span>
 									</div>
 								</div>
 
@@ -553,8 +553,8 @@ const Assets = () => {
 								{/* RiverBit Token */}
 								<div className="flex items-center justify-between">
 									<div className="flex items-center gap-3">
-										<div className="flex items-center justify-center bg-[#92318D] pt-1.5 pb-[9px] px-[11px] rounded-full">
-										<span className="text-white text-sm font-bold">R</span>
+										<div className="flex items-center justify-center bg-primary pt-1.5 pb-[9px] px-[11px] rounded-full">
+										<span className="text-on-primary text-sm font-bold">R</span>
 										</div>
 										<div className="flex flex-col">
 										<span className="text-white text-sm font-bold">RiverBit Token</span>
@@ -563,7 +563,7 @@ const Assets = () => {
 									</div>
 									<div className="flex flex-col items-end">
 										<span className="text-white text-sm font-bold">$1,000.00</span>
-										<span className="text-[#2DA44E] text-sm">+5.67%</span>
+										<span className="text-primary text-sm">+5.67%</span>
 									</div>
 								</div>
 							</div>

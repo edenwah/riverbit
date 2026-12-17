@@ -25,7 +25,7 @@ export default function Toast({
 
   const borderColor =
     type === "success"
-      ? "border-green-600"
+      ? "border-primary"
       : type === "loading"
       ? "border-blue-600"
       : "border-red-600";

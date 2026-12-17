@@ -7,8 +7,8 @@ interface StatusTagProps {
 const StatusTag: React.FC<StatusTagProps> = ({ status }) => {
   // Define colors for each status
   const statusColors: Record<string, string> = {
-    Confirmed: "bg-[#2DA44E] text-white",
-    Active: "bg-[#2DA44E] text-white",
+    Confirmed: "bg-primary text-on-primary",
+    Active: "bg-primary text-on-primary",
     "In Queue (T+4)": "bg-[#DFA42F] text-black",
     Failed: "bg-[#E55353] text-white",
     Pending: "bg-[#8B949E] text-white",
